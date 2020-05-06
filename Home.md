@@ -1,6 +1,6 @@
 Welcome to the PALM wiki!
 
-If you use this software, please cite:
+If you use this software in published work, please cite:
 
 * Stern AJ, *et al.*, PLOS Genetics (2019), https://doi.org/10.1371/journal.pgen.1008384
 * Stern AJ, *et al.*, bioRxiv (2020) (**TODO**: add DOI)
