@@ -1,5 +1,10 @@
 Welcome to the PALM wiki!
 
+If you use this software, please cite:
+
+* Stern AJ, *et al.*, PLOS Genetics (2019), https://doi.org/10.1371/journal.pgen.1008384
+* Stern AJ, *et al.*, bioRxiv (2020) (**TODO**: add DOI)
+
 * * *
 **05/06/2020:** Documentation is still in development. Please raise issues [here on GitHub](https://github.com/35ajstern/palm/issues) (rather than my email) if you have any suggestions or run into any issues.
 * * *
