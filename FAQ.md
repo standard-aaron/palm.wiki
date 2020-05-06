@@ -6,7 +6,7 @@ A: Because the current version of PALM does not explicitly account for uncertain
 
 * * *
 
-Q: *How do I interpret estimates of the selection gradient (Sel/Z)?*
+Q: *How do I interpret estimates of the selection gradient (Sel and/or Z)?*
 
 A: Assuming no confounders (i.e., all pleiotropically related traits under direct selection are included in the PALM analysis), the estimate of the selection gradient is a measure of direct selection. 
 
