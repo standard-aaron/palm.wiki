@@ -5,7 +5,7 @@ Welcome to the PALM wiki!
 * * *
 
 
-# PALM, At A Glance 
+# At a glance 
 
 PALM (Polygenic Adaptation Likelihood Method) is a method for estimating & testing adaptation of complex traits using a combination of population genetic data and GWAS summary statistics.
 
