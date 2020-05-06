@@ -2,8 +2,11 @@ Welcome to the PALM wiki!
 
 If you use this software in published work, please cite:
 
-* Stern AJ, *et al.*, PLOS Genetics (2019), https://doi.org/10.1371/journal.pgen.1008384
 * Stern AJ, *et al.*, bioRxiv (2020) (**TODO**: add DOI)
+
+And also
+
+* Stern AJ, *et al.*, PLOS Genetics (2019), https://doi.org/10.1371/journal.pgen.1008384
 * Speidel L, *et al.*, Nature Genetics (2019), https://doi.org/10.1038/s41588-019-0484-x
 
 * * *
