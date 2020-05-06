@@ -3,15 +3,13 @@ Welcome to the PALM wiki!
 PALM (Polygenic Adaptation Likelihood Method) is a method for estimating & testing adaptation of complex traits using a combination of population genetic data and GWAS summary statistics.
 
 Broadly, PALM relies on two types of data:
-1. Genealogies/coalescence times at SNPs/markers of interest
-2. GWAS summary statistics (sumstats)
+A. Genealogies/coalescence times at SNPs/markers of interest
+B. GWAS summary statistics (sumstats)
 
 The typical pipeline for running PALM looks like this, at a glance:
 
-0. Run `Relate` (`SampleBranchLengths.sh`) on SNPs/markers of interest
-1. Extract coalescence times from SNPs using `coal.py`
-2. Calculate SNP likelihoods using `lik.py` (these are functions of *s*, the selection coefficient of the SNP)
-3. Format sumstats and organize files for PALM.
-4. Run PALM on likelihoods + GWAS using `palm.py`
+1. [Get coalescence times](https://github.com/35ajstern/palm/wiki/1.-Getting-coalescence-times) for SNPs/markers
+2. [Calculate SNP likelihoods](https://github.com/35ajstern/palm/wiki/2.-SNP-likelihoods) using `lik.py` (these are functions of *s*, the selection coefficient of the SNP)
+3. [Format sumstats and organize files](https://github.com/35ajstern/palm/wiki/3.-Metadata-&-input-organization-format) for PALM.
+4. [Run PALM](https://github.com/35ajstern/palm/wiki/4.-Running-PALM) on likelihoods + GWAS using `palm.py`
 
-Note that there are also non-trivial steps involved 
