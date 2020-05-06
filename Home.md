@@ -1,14 +1,5 @@
 Welcome to the PALM wiki!
 
-If you use this software in published work, please cite:
-
-* Stern AJ, *et al.*, bioRxiv (2020) (**TODO**: add DOI)
-
-And also
-
-* Stern AJ, *et al.*, PLOS Genetics (2019), https://doi.org/10.1371/journal.pgen.1008384
-* Speidel L, *et al.*, Nature Genetics (2019), https://doi.org/10.1038/s41588-019-0484-x
-
 * * *
 **05/06/2020:** Documentation is still in development. Please raise issues [here on GitHub](https://github.com/35ajstern/palm/issues) (rather than my email) if you have any suggestions or run into any issues.
 * * *
@@ -29,3 +20,13 @@ The typical pipeline for running PALM looks like this, at a glance:
 3. [Format sumstats and organize files](https://github.com/35ajstern/palm/wiki/3.-Metadata-&-input-organization-format) for PALM.
 4. [Run PALM](https://github.com/35ajstern/palm/wiki/4.-Running-PALM) on likelihoods + GWAS using `palm.py`
 
+* * *
+
+If you use this software in published work, please cite:
+
+* Stern AJ, *et al.*, bioRxiv (2020) (**TODO**: add DOI)
+
+And also
+
+* Stern AJ, *et al.*, PLOS Genetics (2019), https://doi.org/10.1371/journal.pgen.1008384
+* Speidel L, *et al.*, Nature Genetics (2019), https://doi.org/10.1038/s41588-019-0484-x
