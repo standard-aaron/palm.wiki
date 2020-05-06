@@ -20,5 +20,5 @@ Q: *How do I interpret estimates of correlated response (R)*?
 
 A: Assuming no confounders (same definition as above), R can be viewed as a measure of how much indirect selection the trait experiences due to direct selection on the *other* traits in the analysis. 
 
-For example, if Trait I is under positive selection, Trait II is neutral, and rg >> 0%, then MARGINALLY Z_I >> 0, Z_II >> 0, JOINTLY Z_I >> 0, _Z_II_ ~ 0, and R_I ~ 0, R_II >> 0. 
+For example, if Trait I is under positive selection, Trait II is neutral, and rg >> 0%, then MARGINALLY Z_I >> 0, Z_II >> 0, JOINTLY Z_I >> 0, _Z_{II}_ ~ 0, and R_I ~ 0, R_II >> 0. 
 
