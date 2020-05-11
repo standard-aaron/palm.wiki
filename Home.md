@@ -30,7 +30,7 @@ https://datadryad.org/stash/share/7adGHKARPRTcQm3ZvkIXV0EmCCORArxu83M7LKWl1E0
 
 If you use this software in published work, please cite:
 
-* Stern AJ, *et al.*, bioRxiv (2020) (**TODO**: add DOI)
+* Stern AJ, *et al.*, bioRxiv (2020), https://www.biorxiv.org/content/10.1101/2020.05.07.083402v1
 
 And also
 
