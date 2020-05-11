@@ -20,6 +20,12 @@ The typical pipeline for running PALM looks like this, at a glance:
 3. [Format sumstats and organize files](https://github.com/35ajstern/palm/wiki/3.-Metadata-&-input-organization-format) for PALM.
 4. [Run PALM](https://github.com/35ajstern/palm/wiki/4.-Running-PALM) on likelihoods + GWAS using `palm.py`
 
+Example trait metadata/sumstats & SNP likelihoods can be downloaded from 
+
+https://datadryad.org/stash/share/7adGHKARPRTcQm3ZvkIXV0EmCCORArxu83M7LKWl1E0 
+
+(These are useful to follow some of the later tutorial steps)
+
 * * *
 
 If you use this software in published work, please cite:
