@@ -1,7 +1,9 @@
 Welcome to the PALM wiki!
 
-* * *
-**05/06/2020:** Documentation is still in development. Please raise issues [here on GitHub](https://github.com/35ajstern/palm/issues) (rather than my email) if you have any suggestions or run into any issues.
+* * * 
+# Announcements
+* **05/20/2020:** Please see new documentation for Relate v1.1. The output format of SampleBranchLengths has changed, which has streamlined the process of running PALM (and CLUES) on Relate-inferred trees.
+* **05/06/2020:** Documentation is still in development. Please raise issues [here on GitHub](https://github.com/35ajstern/palm/issues) (rather than my email) if you have any suggestions or run into any issues.
 * * *
 
 
